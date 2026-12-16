@@ -1,132 +1,174 @@
+ <!-- Profile README for github.com/SakshiNavle -->
 
-# Hi, I'm Sakshi Navale 👋
+<div align="center">
 
-### Python Developer | AI/ML & Deep Learning | Electronics and Computer Engineering
+# Hey, I'm Sakshi Navale 👋
 
-I'm a final-year Electronics and Computer Engineering student with a strong interest in **Python, Artificial Intelligence, Machine Learning and Deep Learning**.
+### Python Developer | AI/ML | Deep Learning
 
-I enjoy exploring intelligent systems, experimenting with machine learning models, working with datasets, and developing practical AI-powered applications. I also work with backend and frontend technologies to turn ideas into functional software.
+*Exploring intelligent systems, building practical AI solutions.*
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+%7C+Machine+Learning+%7C+Deep+Learning;Building+AI-powered+applications;Exploring+Neural+Networks+and+Generative+AI" alt="Typing SVG" />
+
+<p>
+  <a href="https://github.com/SakshiNavle">
+    <img src="https://komarev.com/ghpvc/?username=SakshiNavle&style=for-the-badge&color=blueviolet" alt="Profile views"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sakshiinavale/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
+
+</div>
 
 ---
 
-## 🧠 Areas of Interest
+## 👩‍💻 About Me
 
-- Artificial Intelligence and Generative AI
-- Machine Learning and Predictive Modeling
-- Deep Learning and Neural Networks
-- Natural Language Processing
-- Computer Vision
-- Edge AI and Model Optimization
-- Python Development and AI Integration
+- 🎓 Final-year Electronics and Computer Engineering student.
+- 🐍 Interested in Python development and AI/ML engineering.
+- 🧠 Exploring Machine Learning, Deep Learning and Neural Networks.
+- 🤖 Interested in Generative AI, NLP and intelligent applications.
+- ⚡ Exploring Edge AI and machine learning model optimization.
+- 💻 Also work with backend and frontend technologies to build complete applications.
 
-## 🛠️ Tech Stack
+---
 
-**Programming Languages**
-- Python, C, JavaScript, SQL
+## 🧰 Tech Stack
 
-**Machine Learning & Deep Learning**
-- Scikit-learn, TensorFlow, Keras
-- CNN, LSTM, Neural Networks
-- Model Training, Evaluation and Optimization
+### 🐍 Programming
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,js,ts,sql" />
+</p>
 
-**Data Science**
-- NumPy, Pandas, Matplotlib
+### 🧠 AI / Machine Learning / Deep Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+</p>
 
-**Generative AI**
-- Gemini API, AI-powered applications
+### 🌐 Web & Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,html,css,tailwind" />
+</p>
 
-**Backend Development**
-- FastAPI, Node.js, Express.js
+### 🗄️ Databases & Developer Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,sqlite,git,github,vscode,postman,jupyter" />
+</p>
 
-**Frontend Development**
-- React.js, HTML5, CSS3, Tailwind CSS
-
-**Databases**
-- SQLite, MongoDB, SQLAlchemy
-
-**Tools & Platforms**
-- Git, GitHub, Jupyter Notebook, VS Code, Postman
-
-**Embedded & Edge AI**
-- ESP32, Arduino, TensorFlow Lite Micro, CAN Bus
+### ⚙️ Embedded & Edge AI
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino" />
+  <img src="https://img.shields.io/badge/ESP32-Microcontroller-E7352C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TensorFlow_Lite_Micro-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CAN_Bus-Automotive-blue?style=for-the-badge"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. GuardCAN – Automotive CAN Bus Intrusion Detection System
+<table>
+<tr>
+<td width="50%">
 
-An edge-AI-based system designed to detect abnormal activity in automotive CAN Bus traffic.
+### 🛡️ GuardCAN
+**Automotive CAN Bus Intrusion Detection**
 
-- Worked with 2M+ CAN frames from automotive datasets.
-- Developed a four-class LSTM classification model.
-- Classified traffic into Normal, DoS, Fuzzy and Impersonation categories.
-- Achieved 93% evaluation accuracy in the reported model evaluation.
-- Applied INT8 quantization to reduce model size by approximately 4×.
-- Deployed the quantized model on ESP32 using TensorFlow Lite Micro.
-- Validated embedded inference against Python reference predictions.
+- Four-class LSTM classification.
+- Worked with 2M+ CAN frames.
+- Reported 93% evaluation accuracy.
+- INT8 quantization and ESP32 deployment.
 
-**Tech:** Python, TensorFlow, LSTM, NumPy, ESP32, C++, TensorFlow Lite Micro, CAN Bus.
+**Python · TensorFlow · LSTM · ESP32**
 
-### 2. Weather-PIDS – Weather Prediction and Information System
+</td>
+<td width="50%">
 
-A machine-learning-based weather application combining predictive modeling with a web interface.
+### 🌦️ Weather-PIDS
+**Weather Prediction System**
 
-- Developed a Random Forest-based weather prediction workflow.
-- Built REST APIs using FastAPI.
-- Used SQLite and SQLAlchemy for database operations.
-- Integrated the frontend with backend services.
-- Worked with historical weather data for predictive insights.
+- Random Forest prediction workflow.
+- FastAPI backend and REST APIs.
+- SQLite database integration.
+- React-based frontend.
 
-**Tech:** Python, Scikit-learn, Pandas, FastAPI, SQLite, SQLAlchemy, React, TypeScript.
+**Python · Scikit-learn · FastAPI · React**
 
-### 3. YouTube Summarizer – AI-Powered Video Intelligence
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-A full-stack application that extracts YouTube transcripts and generates structured summaries using generative AI.
+### ▶️ YouTube Summarizer
+**AI-Powered Video Intelligence**
 
-- Integrated Gemini API for AI-generated summaries.
-- Implemented transcript extraction and question-answering workflows.
-- Included key-point extraction, timestamps and translation features.
-- Documented bookmark, notes and summary-history functionality.
+- YouTube transcript extraction.
+- Gemini-powered video summaries.
+- Key points and question-answering.
+- Translation and timestamps.
 
-**Tech:** React, JavaScript, Node.js, Express.js, MongoDB, Gemini API.
+**React · Node.js · Express · MongoDB · Gemini**
 
----
+</td>
+<td width="50%">
 
-## 📚 Currently Exploring
+### 🔬 Exploring Next
+**AI & Deep Learning**
 
-- Advanced Machine Learning
-- Deep Learning architectures
-- Convolutional Neural Networks (CNNs)
-- Recurrent Neural Networks (RNNs) and LSTMs
-- Natural Language Processing (NLP)
-- Generative AI and Large Language Models
-- Model deployment and inference optimization
+- Neural network architectures.
+- Computer Vision and NLP.
+- Generative AI applications.
+- Model evaluation and deployment.
+
+**Python · TensorFlow · Machine Learning**
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🏆 Achievements
 
-- **Top 108 Teams** – Tata InnoVent, AI at the Edge – Automotive.
-- **Top 100 Teams** – KPIT Sparkle 2026, shortlisted for Phase 2.
-- **Design Registration** – Smart Pill Reminder, Design No. 501806-001.
+<p>
+  🏅 <b>Top 108 Teams</b> – Tata InnoVent, AI at the Edge – Automotive<br/>
+  🏅 <b>Top 100 Teams</b> – KPIT Sparkle 2026, Phase 2 shortlisted<br/>
+  📜 <b>Design Registration</b> – Smart Pill Reminder, No. 501806-001
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SakshiNavle&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SakshiNavle&layout=compact&theme=tokyonight&hide_border=true)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SakshiNavle&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SakshiNavle&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-## 🤝 Connect With Me
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=SakshiNavle&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sakshiinavale/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-SakshiNavle-black?style=for-the-badge&logo=github)](https://github.com/SakshiNavle)
+</div>
 
 ---
 
-*Building, experimenting and learning at the intersection of Python, AI and intelligent systems.*
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sakshiinavale/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/SakshiNavle">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+*Turning curiosity into code, data into insights, and ideas into intelligent solutions.*
+
+</div>
